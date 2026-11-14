@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.2.3 (2026-11-14)
+
+- New: the friends button opens Buddies: accept or decline requests, add any penguin in the room, see which buddies are online and add a penguin by name.
+- Improved: the friends button shows how many requests are waiting, and Y on a player card opens Buddies.
+- Fixed: button prompts on the lower bar fit each button symbol.
+
+Downloads: [v0.2.3](https://github.com/Tweebbo/gopenguin-consoles/releases/tag/v0.2.3)
+
 ## 0.2.2 (2026-11-09)
 
 - Changed: Ice Fishing moved to the Ski Lodge. Walk to the Gone Fishing door and press A, or tap the button.
